@@ -1,4 +1,4 @@
-_This article appeared in the [Autumn 2011 issue of 2600](http://store.2600.com/autumn2011.html). The text mentions the Palm Pre early on, as it had an easily scriptable way to get regular location coordinates, but the rest of the article is agnostic about the source of the GPS data. This article resulted from my early work on **magellan**. The text is the same as was submitting to 2600, with some minor formatting tweaks to conver it to markdown. _
+_This article appeared in the [Autumn 2011 issue of 2600](http://store.2600.com/autumn2011.html). The text mentions the Palm Pre early on, as it had an easily scriptable way to get regular location coordinates, but the rest of the article is agnostic about the source of the GPS data. This article resulted from my early work on **magellan**. The text is the same as was submitting to 2600, with some minor formatting tweaks to conver it to markdown._
 
 # Logging & Analysis with your GPS-enabled phone
 
@@ -42,5 +42,5 @@ Although your location information is available to your cell phone provider (and
 
 1. http://www.webos-internals.org/wiki/Patch_webOS_GPS_Tracking
 2. I find the assisted-GPS on the webOS phone rarely provides (accurate) altitude information so it may or may not be useful to factor this into the analysis.
-3. https://secure.wikimedia.org/wikipedia/en/wiki/Haversine_formula
+3. https://en.wikipedia.org/wiki/Haversine_formula
 4. https://code.google.com/apis/maps/documentation/staticmaps/
